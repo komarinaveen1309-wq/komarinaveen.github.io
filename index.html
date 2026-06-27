@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Komari Naveen Kumar — Senior Telecom Engineer & OSP Design Specialist. 7+ years designing FTTx/GPON fiber networks across the US, Canada, and Australia.">
+<meta name="keywords" content="Telecom Engineer, OSP Engineering, Outside Plant, FTTx, GPON, AutoCAD, SpatialNet, 3-GIS, Fiber Network Design">
+<meta name="author" content="Komari Naveen Kumar">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Komari Naveen Kumar | Senior Telecom & OSP Engineer">
+<meta property="og:description" content="7+ years designing FTTx/GPON fiber networks across the US, Canada, and Australia.">
+
+<title>Komari Naveen Kumar | Senior Telecom &amp; OSP Engineer</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+/* ============================================
+   TOKENS
+   ============================================ */
+:root{
+  --navy-900:#0A1F38;
+  --navy-800:#0B2545;
+  --navy-700:#13355E;
+  --steel-500:#3B6EA5;
+  --steel-100:#E7EEF5;
+  --gold-500:#C9A24B;
+  --ink-900:#16212E;
+  --ink-600:#4B5A6B;
+  --ink-400:#7E8C9B;
+  --paper-0:#FFFFFF;
+  --paper-50:#F6F8FA;
+  --paper-100:#EEF1F5;
+  --line-200:#DCE3EB;
+
+  --font-display:'Source Serif 4', Georgia, serif;
+  --font-body:'Inter', -apple-system, sans-serif;
+  --font-mono:'IBM Plex Mono', monospace;
+
+  --container:1180px;
+  --radius-sm:4px;
+  --radius-md:8px;
+  --shadow-card:0 1px 2px rgba(10,31,56,0.04), 0 4px 16px rgba(10,31,56,0.06);
+  --shadow-card-hover:0 4px 8px rgba(10,31,56,0.06), 0 12px 28px rgba(10,31,56,0.10);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto;}
+  *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important;}
+}
+
+body{
+  font-family:var(--font-body);
+  color:var(--ink-900);
+  background:var(--paper-0);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+a{color:inherit; text-decoration:none;}
+img{max-width:100%; display:block;}
+ul{list-style:none;}
+button{font-family:inherit; cursor:pointer; border:none; background:none;}
+
+.container{
+  width:100%;
+  max-width:var(--container);
+  margin:0 auto;
+  padding:0 32px;
+}
+
+:focus-visible{
+  outline:2px solid var(--steel-500);
+  outline-offset:3px;
+  border-radius:2px;
+}
+
+/* ============================================
+   TYPE
+   ============================================ */
+h1,h2,h3,h4{
+  font-family:var(--font-display);
+  font-weight:600;
+  color:var(--navy-900);
+  letter-spacing:-0.01em;
+}
+
+.eyebrow{
+  font-family:var(--font-mono);
+  font-size:11.5px;
+  font-weight:500;
+  letter-spacing:0.12em;
+  text-transform:uppercase;
+  color:var(--steel-500);
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+}
+.eyebrow::before{
+  content:'';
+  width:18px;
+  height:1px;
+  background:var(--gold-500);
+  display:inline-block;
+}
+
+.section-head{
+  margin-bottom:48px;
+}
+.section-head h2{
+  font-size:clamp(28px,3.4vw,38px);
+  margin-top:10px;
+  line-height:1.15;
+}
+
+/* ============================================
+   BUTTONS
+   ============================================ */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  font-family:var(--font-body);
+  font-weight:600;
+  font-size:14.5px;
+  padding:13px 26px;
+  border-radius:var(--radius-sm);
+  transition:transform .18s ease, box-shadow .18s ease, background .18s ease, color .18s ease, border-color .18s ease;
+  white-space:nowrap;
+}
+.btn-primary{
+  background:var(--navy-900);
+  color:var(--paper-0);
+  border:1px solid var(--navy-900);
+}
+.btn-primary:hover{
+  background:var(--navy-700);
+  box-shadow:var(--shadow-card-hover);
+  transform:translateY(-1px);
+}
+.btn-outline{
+  background:transparent;
+  color:var(--navy-900);
+  border:1px solid var(--line-200);
+}
+.btn-outline:hover{
+  border-color:var(--navy-900);
+  background:var(--paper-50);
+}
+.btn-sm{padding:9px 18px; font-size:13.5px;}
+.btn-block{width:100%; justify-content:center;}
+
+/* ============================================
+   HEADER
+   ============================================ */
+.header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(255,255,255,0.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line-200);
+}
+.nav-container{
+  max-width:var(--container);
+  margin:0 auto;
+  padding:18px 32px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo{
+  font-family:var(--font-display);
+  font-size:19px;
+  font-weight:600;
+  color:var(--navy-900);
+  letter-spacing:-0.01em;
+}
+.logo-mark{
+  color:var(--gold-500);
+}
+.nav-list{
+  display:flex;
+  gap:36px;
+}
+.nav-link{
+  font-size:14px;
+  font-weight:500;
+  color:var(--ink-600);
+  position:relative;
+  padding:4px 0;
+  transition:color .18s ease;
+}
+.nav-link:hover, .nav-link.active{color:var(--navy-900);}
+.nav-link.active::after{
+  content:'';
+  position:absolute;
+  left:0; bottom:-2px;
+  width:100%; height:2px;
+  background:var(--gold-500);
+}
+.nav-actions{display:flex; align-items:center; gap:18px;}
+.mobile-toggle{display:none; flex-direction:column; gap:5px; width:24px;}
+.mobile-toggle .bar{height:2px; width:100%; background:var(--navy-900); border-radius:2px;}
+
+/* ============================================
+   HERO
+   ============================================ */
+.hero{
+  padding:96px 0 80px;
+  background:linear-gradient(180deg, var(--paper-0) 0%, var(--paper-50) 100%);
+  border-bottom:1px solid var(--line-200);
+}
+.hero-grid{
+  display:grid;
+  grid-template-columns:1.15fr 0.85fr;
+  gap:64px;
+  align-items:center;
+}
+.hero-eyebrow{margin-bottom:22px;}
+.hero h1{
+  font-size:clamp(34px,4.6vw,52px);
+  line-height:1.12;
+  margin-bottom:22px;
+}
+.hero h1 em{
+  font-style:normal;
+  color:var(--steel-500);
+  position:relative;
+}
+.hero-sub{
+  font-size:17px;
+  color:var(--ink-600);
+  max-width:540px;
+  margin-bottom:34px;
+  line-height:1.7;
+}
+.hero-actions{
+  display:flex;
+  gap:14px;
+  margin-bottom:44px;
+}
+
+.route-rail{
+  display:flex;
+  align-items:center;
+  gap:0;
+  max-width:520px;
+}
+.route-rail .seg{
+  display:flex;
+  align-items:center;
+  gap:0;
+  flex:1;
+}
+.route-node{
+  width:9px; height:9px;
+  border-radius:50%;
+  background:var(--navy-900);
+  border:2px solid var(--paper-0);
+  box-shadow:0 0 0 1px var(--line-200);
+  flex-shrink:0;
+}
+.route-node.gold{background:var(--gold-500); box-shadow:0 0 0 1px var(--gold-500), 0 0 0 4px rgba(201,162,75,0.15);}
+.route-track{
+  height:1px;
+  background:var(--line-200);
+  flex:1;
+}
+.route-labels{
+  display:flex;
+  justify-content:space-between;
+  margin-top:10px;
+  max-width:520px;
+}
+.route-labels span{
+  font-family:var(--font-mono);
+  font-size:10.5px;
+  color:var(--ink-400);
+  letter-spacing:0.02em;
+}
+.route-labels span:last-child{color:var(--gold-500); font-weight:500;}
+
+.hero-portrait-wrap{
+  display:flex;
+  justify-content:center;
+}
+.portrait-frame{
+  position:relative;
+  width:320px;
+}
+.portrait-card{
+  background:var(--paper-0);
+  border:1px solid var(--line-200);
+  border-radius:var(--radius-md);
+  padding:14px;
+  box-shadow:var(--shadow-card);
+}
+.portrait-img-box{
+  width:100%;
+  aspect-ratio:4/5;
+  border-radius:6px;
+  overflow:hidden;
+  background:linear-gradient(160deg, var(--navy-800), var(--navy-700));
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+}
+.portrait-img-box img{
+  width:100%; height:100%;
+  object-fit:cover;
+  display:none;
+}
+.portrait-placeholder{
+  color:rgba(255,255,255,0.92);
+  font-family:var(--font-display);
+  font-size:54px;
+  font-weight:600;
+  letter-spacing:0.02em;
+}
+.portrait-caption{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 4px 4px;
+  border-top:1px solid var(--line-200);
+  margin-top:14px;
+}
+.portrait-caption .name{font-weight:600; font-size:14.5px; color:var(--navy-900);}
+.portrait-caption .role{font-size:12px; color:var(--ink-400);}
+.portrait-badge{
+  position:absolute;
+  top:-14px; right:-18px;
+  background:var(--navy-900);
+  color:var(--paper-0);
+  font-family:var(--font-mono);
+  font-size:11px;
+  font-weight:500;
+  padding:7px 13px;
+  border-radius:20px;
+  display:flex;
+  align-items:center;
+  gap:6px;
+  box-shadow:var(--shadow-card);
+}
+.portrait-badge .dot{
+  width:6px; height:6px; border-radius:50%;
+  background:#4ADE80;
+}
+
+/* ============================================
+   SECTIONS GENERAL
+   ============================================ */
+.section{padding:96px 0;}
+.section-alt{background:var(--paper-50);}
+
+/* ============================================
+   ABOUT
+   ============================================ */
+.about-grid{
+  display:grid;
+  grid-template-columns:1.1fr 0.9fr;
+  gap:72px;
+}
+.about-lead{
+  font-family:var(--font-display);
+  font-size:22px;
+  line-height:1.5;
+  color:var(--navy-900);
+  margin-bottom:24px;
+}
+.about-body p{
+  color:var(--ink-600);
+  font-size:15.5px;
+  margin-bottom:16px;
+}
+.stat-row{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:1px;
+  background:var(--line-200);
+  border:1px solid var(--line-200);
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  margin-top:36px;
+}
+.stat-cell{
+  background:var(--paper-0);
+  padding:24px 18px;
+  text-align:center;
+}
+.stat-cell .num{
+  font-family:var(--font-display);
+  font-size:30px;
+  font-weight:600;
+  color:var(--navy-900);
+  display:block;
+}
+.stat-cell .lbl{
+  font-size:12px;
+  color:var(--ink-400);
+  margin-top:6px;
+  display:block;
+  line-height:1.4;
+}
+
+.skills-block h3{
+  font-family:var(--font-body);
+  font-size:13px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:0.06em;
+  color:var(--ink-400);
+  margin-bottom:18px;
+}
+.skill-card{
+  background:var(--paper-0);
+  border:1px solid var(--line-200);
+  border-radius:var(--radius-md);
+  padding:22px;
+  margin-bottom:16px;
+}
+.skill-card-head{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:14px;
+}
+.skill-card-head i{color:var(--steel-500); font-size:15px;}
+.skill-card-head h4{
+  font-family:var(--font-body);
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--navy-900);
+}
+.tag-row{display:flex; flex-wrap:wrap; gap:8px;}
+.tag-pill{
+  font-size:12.5px;
+  font-weight:500;
+  color:var(--navy-800);
+  background:var(--steel-100);
+  padding:6px 12px;
+  border-radius:20px;
+}
+
+/* ============================================
+   EXPERIENCE TIMELINE
+   ============================================ */
+.timeline{
+  position:relative;
+  max-width:760px;
+}
+.timeline::before{
+  content:'';
+  position:absolute;
+  left:7px; top:6px; bottom:6px;
+  width:1px;
+  background:var(--line-200);
+}
+.tl-item{
+  position:relative;
+  padding-left:38px;
+  padding-bottom:44px;
+}
+.tl-item:last-child{padding-bottom:0;}
+.tl-dot{
+  position:absolute;
+  left:0; top:4px;
+  width:15px; height:15px;
+  border-radius:50%;
+  background:var(--paper-0);
+  border:2px solid var(--navy-900);
+}
+.tl-dot.is-edu{border-color:var(--gold-500);}
+.tl-date{
+  font-family:var(--font-mono);
+  font-size:12px;
+  color:var(--steel-500);
+  font-weight:500;
+  letter-spacing:0.02em;
+  margin-bottom:6px;
+  display:block;
+}
+.tl-role{
+  font-family:var(--font-body);
+  font-size:18px;
+  font-weight:700;
+  color:var(--navy-900);
+  margin-bottom:3px;
+}
+.tl-company{
+  font-size:14px;
+  color:var(--ink-400);
+  font-weight:500;
+  margin-bottom:10px;
+}
+.tl-desc{
+  font-size:14.5px;
+  color:var(--ink-600);
+  max-width:600px;
+}
+
+/* ============================================
+   PROJECTS
+   ============================================ */
+.filter-row{
+  display:flex;
+  gap:10px;
+  margin-bottom:40px;
+  flex-wrap:wrap;
+}
+.filter-btn{
+  font-size:13px;
+  font-weight:600;
+  padding:9px 18px;
+  border-radius:20px;
+  border:1px solid var(--line-200);
+  color:var(--ink-600);
+  background:var(--paper-0);
+  transition:all .15s ease;
+}
+.filter-btn:hover{border-color:var(--navy-900); color:var(--navy-900);}
+.filter-btn.active{
+  background:var(--navy-900);
+  border-color:var(--navy-900);
+  color:var(--paper-0);
+}
+
+.projects-grid{
+  display:grid;
+  grid-template-columns:repeat(2, 1fr);
+  gap:24px;
+}
+.project-card{
+  background:var(--paper-0);
+  border:1px solid var(--line-200);
+  border-radius:var(--radius-md);
+  overflow:hidden;
+  transition:box-shadow .2s ease, transform .2s ease, border-color .2s ease;
+  display:flex;
+  flex-direction:column;
+}
+.project-card:hover{
+  box-shadow:var(--shadow-card-hover);
+  transform:translateY(-3px);
+  border-color:var(--steel-500);
+}
+.project-visual{
+  height:120px;
+  background:var(--navy-900);
+  position:relative;
+  overflow:hidden;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+.project-visual svg{width:100%; height:100%;}
+.project-body{padding:22px 24px 24px;}
+.project-meta-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:12px;
+}
+.project-tag{
+  font-family:var(--font-mono);
+  font-size:10.5px;
+  font-weight:500;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
+  color:var(--steel-500);
+}
+.project-client{
+  font-size:12px;
+  font-weight:600;
+  color:var(--navy-900);
+  background:var(--steel-100);
+  padding:4px 10px;
+  border-radius:4px;
+}
+.project-title{
+  font-family:var(--font-body);
+  font-size:17px;
+  font-weight:700;
+  color:var(--navy-900);
+  margin-bottom:10px;
+}
+.project-desc{
+  font-size:14px;
+  color:var(--ink-600);
+  margin-bottom:16px;
+  line-height:1.6;
+}
+.project-tools{
+  display:flex;
+  flex-wrap:wrap;
+  gap:7px;
+}
+.tool-chip{
+  font-size:11.5px;
+  font-weight:500;
+  color:var(--ink-600);
+  border:1px solid var(--line-200);
+  padding:4px 10px;
+  border-radius:4px;
+}
+
+/* ============================================
+   CONTACT
+   ============================================ */
+.contact-grid{
+  display:grid;
+  grid-template-columns:0.9fr 1.1fr;
+  gap:64px;
+}
+.contact-side h3{
+  font-size:24px;
+  margin-bottom:14px;
+}
+.contact-side p{
+  color:var(--ink-600);
+  font-size:15px;
+  margin-bottom:32px;
+  max-width:420px;
+}
+.contact-item{
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  padding:16px 0;
+  border-bottom:1px solid var(--line-200);
+}
+.contact-item:first-of-type{border-top:1px solid var(--line-200);}
+.contact-icon{
+  width:36px; height:36px;
+  border-radius:50%;
+  background:var(--steel-100);
+  color:var(--navy-900);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+  flex-shrink:0;
+}
+.contact-detail span{
+  display:block;
+  font-size:11.5px;
+  color:var(--ink-400);
+  text-transform:uppercase;
+  letter-spacing:0.04em;
+  margin-bottom:3px;
+}
+.contact-detail a, .contact-detail strong{
+  font-size:14.5px;
+  font-weight:600;
+  color:var(--navy-900);
+}
+.contact-detail a:hover{color:var(--steel-500);}
+
+.contact-form-card{
+  background:var(--paper-50);
+  border:1px solid var(--line-200);
+  border-radius:var(--radius-md);
+  padding:32px;
+}
+.form-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-bottom:16px;}
+.field{margin-bottom:16px;}
+.field label{
+  display:block;
+  font-size:12.5px;
+  font-weight:600;
+  color:var(--navy-900);
+  margin-bottom:7px;
+}
+.field input, .field textarea{
+  width:100%;
+  font-family:var(--font-body);
+  font-size:14px;
+  padding:11px 14px;
+  border:1px solid var(--line-200);
+  border-radius:var(--radius-sm);
+  background:var(--paper-0);
+  color:var(--ink-900);
+  transition:border-color .15s ease;
+}
+.field input:focus, .field textarea:focus{
+  border-color:var(--steel-500);
+  outline:none;
+}
+.field textarea{resize:vertical; min-height:110px;}
+.form-note{
+  font-size:12px;
+  color:var(--ink-400);
+  margin-top:14px;
+  text-align:center;
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer{
+  border-top:1px solid var(--line-200);
+  padding:32px 0;
+}
+.footer-row{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+}
+.footer-row p{font-size:13px; color:var(--ink-400);}
+.footer-row a{font-size:13px; color:var(--ink-400);}
+.footer-row a:hover{color:var(--navy-900);}
+
+/* ============================================
+   SCROLL REVEAL
+   ============================================ */
+.reveal{
+  opacity:0;
+  transform:translateY(16px);
+  transition:opacity .6s ease, transform .6s ease;
+}
+.reveal.is-visible{opacity:1; transform:translateY(0);}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width:980px){
+  .hero-grid, .about-grid, .contact-grid{grid-template-columns:1fr; gap:48px;}
+  .hero-portrait-wrap{order:-1;}
+  .portrait-frame{width:220px;}
+  .projects-grid{grid-template-columns:1fr;}
+  .nav-list{display:none;}
+  .mobile-toggle{display:flex;}
+}
+@media (max-width:600px){
+  .container{padding:0 20px;}
+  .section{padding:64px 0;}
+  .hero{padding:64px 0 56px;}
+  .stat-row{grid-template-columns:1fr;}
+  .form-grid{grid-template-columns:1fr;}
+  .nav-actions .btn-sm{display:none;}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="nav-container">
+    <a href="#hero" class="logo">Komari Naveen<span class="logo-mark">.</span></a>
+    <nav>
+      <ul class="nav-list">
+        <li><a href="#hero" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <a href="#contact" class="btn btn-outline btn-sm">Hire Me</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-eyebrow eyebrow">SENIOR TELECOM ENGINEER &middot; OSP DESIGN</div>
+        <h1>Building the fiber networks <em>millions connect through.</em></h1>
+        <p class="hero-sub">
+          7+ years engineering construction-ready FTTx/GPON outside plant designs &mdash;
+          from high-level network architecture to detailed splice and routing documentation &mdash;
+          across the United States, Canada, and Australia.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Project Portfolio</a>
+          <a href="#contact" class="btn btn-outline">Download Resume</a>
+        </div>
+
+        <div class="route-rail" aria-hidden="true">
+          <div class="seg"><div class="route-node"></div><div class="route-track"></div></div>
+          <div class="seg"><div class="route-node"></div><div class="route-track"></div></div>
+          <div class="seg"><div class="route-node"></div><div class="route-track"></div></div>
+          <div class="route-node gold"></div>
+        </div>
+        <div class="route-labels">
+          <span>2019 &middot; GIS Engineer</span>
+          <span>2021 &middot; Design Specialist</span>
+          <span>2026 &middot; Senior Engineer</span>
+        </div>
+      </div>
+
+      <div class="hero-portrait-wrap">
+        <div class="portrait-frame">
+          <div class="portrait-badge"><span class="dot"></span> Open to opportunities</div>
+          <div class="portrait-card">
+            <div class="portrait-img-box">
+              <!-- Replace this placeholder with: <img src="avatar.jpg" alt="Komari Naveen Kumar"> -->
+              <span class="portrait-placeholder">KN</span>
+            </div>
+            <div class="portrait-caption">
+              <span class="name">Komari Naveen Kumar</span>
+              <span class="role">Hyderabad, IN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">PROFILE</div>
+        <h2>Professional Summary</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="reveal">
+          <p class="about-lead">
+            A design-minded telecommunications engineer delivering complete, construction-ready fiber optic infrastructure across three continents.
+          </p>
+          <div class="about-body">
+            <p>I specialize in Outside Plant (OSP) engineering &mdash; high-level and detailed design documents (HLD/DDD), splitter and FDH capacity sizing, and the permitting and right-of-way (ROW) processes that get a network from drawing board to construction.</p>
+            <p>Across roles at Centillion, Cyient, and Shalom Geo Tech, I've planned thousands of home passes and engineered aerial and underground layouts that meet utility standards while consistently passing first-time QA review.</p>
+          </div>
+
+          <div class="stat-row">
+            <div class="stat-cell"><span class="num">7+</span><span class="lbl">Years in OSP&nbsp;Design</span></div>
+            <div class="stat-cell"><span class="num">3</span><span class="lbl">Countries Delivered&nbsp;(US/CA/AU)</span></div>
+            <div class="stat-cell"><span class="num">100%</span><span class="lbl">First-Pass QA&nbsp;Rate</span></div>
+          </div>
+        </div>
+
+        <div class="skills-block reveal">
+          <h3>Toolbox &amp; Domain Knowledge</h3>
+          <div class="skill-card">
+            <div class="skill-card-head"><i class="fa-solid fa-compass-drafting"></i><h4>Applications &amp; GIS</h4></div>
+            <div class="tag-row">
+              <span class="tag-pill">SpatialNet</span>
+              <span class="tag-pill">AutoCAD</span>
+              <span class="tag-pill">3-GIS</span>
+              <span class="tag-pill">G-Technology</span>
+              <span class="tag-pill">Katapult</span>
+              <span class="tag-pill">Google Earth Pro</span>
+              <span class="tag-pill">Lidar / IKE</span>
+              <span class="tag-pill">Fulcrum</span>
+            </div>
+          </div>
+          <div class="skill-card">
+            <div class="skill-card-head"><i class="fa-solid fa-network-wired"></i><h4>Network Engineering</h4></div>
+            <div class="tag-row">
+              <span class="tag-pill">FTTx / FTTH Layouts</span>
+              <span class="tag-pill">GPON / PON Architecture</span>
+              <span class="tag-pill">FDH &amp; Splitter Sizing</span>
+              <span class="tag-pill">Duct &amp; Conduit Sizing</span>
+              <span class="tag-pill">Aerial Pole Design</span>
+              <span class="tag-pill">BOM / BOQ Generation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">CAREER &amp; EDUCATION</div>
+        <h2>Experience &amp; Education</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <span class="tl-date">APRIL 2026 &mdash; PRESENT</span>
+          <h3 class="tl-role">Senior Telecom Engineer</h3>
+          <div class="tl-company">Centillion Networks Private Limited</div>
+          <p class="tl-desc">Overseeing high-level fiber designs, optimizing distribution routes to maximize coverage, and supervising operations to ensure uninterrupted network connectivity. Coordinating maintenance schedules to improve system reliability.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <span class="tl-date">SEPT 2021 &mdash; APRIL 2026</span>
+          <h3 class="tl-role">Design Specialist</h3>
+          <div class="tl-company">Cyient Limited</div>
+          <p class="tl-desc">Led end-to-end FTTP fiber network engineering projects. Developed feeder, distribution, and access network layouts. Handled splitter placement and cable routing while producing construction-ready schematics and as-built documentation.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <span class="tl-date">JULY 2019 &mdash; JULY 2021</span>
+          <h3 class="tl-role">GIS Engineer</h3>
+          <div class="tl-company">Shalom Geo Tech Solutions</div>
+          <p class="tl-desc">Designed end-to-end FTTH/OSP fiber networks, replacing legacy copper with high-efficiency fiber. Managed pole placement, drop routes, and splice layouts while delivering complete DWG documentation.</p>
+        </div>
+        <div class="tl-item reveal">
+          <div class="tl-dot is-edu"></div>
+          <span class="tl-date">JUNE 2014 &mdash; AUGUST 2017</span>
+          <h3 class="tl-role">Diploma in Electrical &amp; Electronics Engineering</h3>
+          <div class="tl-company">Jawaharlal Nehru Technological University (JNTU), Hyderabad</div>
+          <p class="tl-desc">GPA: 7.5/10. Specialized in circuit layouts, electrical drafting, power transmission systems, and electrical drawing standards.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">SELECTED WORK</div>
+        <h2>Telecom Projects</h2>
+      </div>
+
+      <div class="filter-row reveal">
+        <button class="filter-btn active" data-filter="all">All Work</button>
+        <button class="filter-btn" data-filter="fttx">FTTx / FTTP</button>
+        <button class="filter-btn" data-filter="gis">GIS / Routing</button>
+        <button class="filter-btn" data-filter="cad">CAD / Infrastructure</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+
+        <div class="project-card reveal" data-category="fttx">
+          <div class="project-visual">
+            <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+              <line x1="150" y1="60" x2="60" y2="25" stroke="#3B6EA5" stroke-width="1.5"/>
+              <line x1="150" y1="60" x2="240" y2="30" stroke="#3B6EA5" stroke-width="1.5"/>
+              <line x1="150" y1="60" x2="120" y2="95" stroke="#3B6EA5" stroke-width="1.5"/>
+              <line x1="150" y1="60" x2="210" y2="90" stroke="#3B6EA5" stroke-width="1.5"/>
+              <circle cx="150" cy="60" r="6" fill="#C9A24B"/>
+              <circle cx="60" cy="25" r="4" fill="#fff"/>
+              <circle cx="240" cy="30" r="4" fill="#fff"/>
+              <circle cx="120" cy="95" r="4" fill="#fff"/>
+              <circle cx="210" cy="90" r="4" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-tag">FTTx / FTTP</span>
+              <span class="project-client">LUMOS &middot; USA</span>
+            </div>
+            <h3 class="project-title">Lumos Fiber Expansion</h3>
+            <p class="project-desc">Planned and designed splitter-based FTTP networks for a national broadband rollout. Managed LCP partitioning and drafted detailed design documents (DDD) with full UFA code alignment.</p>
+            <div class="project-tools">
+              <span class="tool-chip">SpatialNet</span><span class="tool-chip">AutoCAD</span><span class="tool-chip">HLD/DDD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="gis">
+          <div class="project-visual">
+            <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+              <defs><pattern id="grid1" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1"/></pattern></defs>
+              <rect width="300" height="120" fill="url(#grid1)"/>
+              <path d="M 20,100 Q 100,20 280,40" fill="none" stroke="#C9A24B" stroke-width="2"/>
+              <circle cx="20" cy="100" r="4" fill="#fff"/>
+              <circle cx="280" cy="40" r="4" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-tag">GIS / Routing</span>
+              <span class="project-client">NBN VENTIA &middot; AU</span>
+            </div>
+            <h3 class="project-title">NBN (VPL) Network Layout</h3>
+            <p class="project-desc">Conducted pit &amp; pipe routing and equipment placement design, drafting comprehensive HLD/DDD documents with full BOM calculations for the Australian national network.</p>
+            <div class="project-tools">
+              <span class="tool-chip">SpatialNet</span><span class="tool-chip">BOM/BOQ</span><span class="tool-chip">As-Built</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="fttx">
+          <div class="project-visual">
+            <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+              <circle cx="150" cy="60" r="42" fill="none" stroke="#3B6EA5" stroke-width="1.5"/>
+              <circle cx="150" cy="18" r="4" fill="#C9A24B"/>
+              <circle cx="187" cy="80" r="4" fill="#fff"/>
+              <circle cx="113" cy="80" r="4" fill="#fff"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-tag">FTTx / Ring Topology</span>
+              <span class="project-client">METRONET &middot; USA</span>
+            </div>
+            <h3 class="project-title">MetroNet FTTH Layouts</h3>
+            <p class="project-desc">Designed ring topology layouts covering up to 96 home passes per LCP boundary. Optimized distribution sizing, aerial routing, and easement permitting using Google Earth.</p>
+            <div class="project-tools">
+              <span class="tool-chip">3-GIS</span><span class="tool-chip">Google Earth</span><span class="tool-chip">Permits</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="cad">
+          <div class="project-visual">
+            <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+              <line x1="30" y1="60" x2="120" y2="60" stroke="#7E8C9B" stroke-width="3"/>
+              <path d="M 130,55 L 145,60 L 130,65" fill="none" stroke="#C9A24B" stroke-width="2"/>
+              <line x1="160" y1="60" x2="270" y2="60" stroke="#3B6EA5" stroke-width="3"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-tag">CAD / Infrastructure</span>
+              <span class="project-client">CCI &middot; USA</span>
+            </div>
+            <h3 class="project-title">CCI Copper Migration</h3>
+            <p class="project-desc">Engineered the migration of legacy copper lines to high-speed FTTH structures, designing connectivity pathways from central offices (CO) to fiber distribution hubs (FDH).</p>
+            <div class="project-tools">
+              <span class="tool-chip">G-Technology</span><span class="tool-chip">Visio</span><span class="tool-chip">CO-to-FDH</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="cad">
+          <div class="project-visual">
+            <svg viewBox="0 0 300 120" preserveAspectRatio="none">
+              <rect x="55" y="30" width="6" height="60" fill="#7E8C9B"/>
+              <rect x="235" y="30" width="6" height="60" fill="#7E8C9B"/>
+              <path d="M 61,45 Q 150,75 235,45" fill="none" stroke="#3B6EA5" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <div class="project-meta-row">
+              <span class="project-tag">AutoCAD Design</span>
+              <span class="project-client">TELUS &middot; CANADA</span>
+            </div>
+            <h3 class="project-title">Telus Canada FTTH Rollout</h3>
+            <p class="project-desc">Designed aerial pole routes and conducted span loading analysis, drafting detailed DWG design packages and securing high QC approval rates under tight delivery deadlines.</p>
+            <div class="project-tools">
+              <span class="tool-chip">AutoCAD</span><span class="tool-chip">Span Analysis</span><span class="tool-chip">Pole Design</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">GET IN TOUCH</div>
+        <h2>Let's build reliable networks.</h2>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-side reveal">
+          <p>Have a question or looking to collaborate on fiber design, GIS planning, or CAD deliverables? I'd love to hear from you.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div class="contact-detail">
+              <span>Email</span>
+              <a href="mailto:knaveen09121998@gmail.com">knaveen09121998@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-brands fa-linkedin-in"></i></div>
+            <div class="contact-detail">
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/komarinaveen" target="_blank" rel="noopener">linkedin.com/in/komarinaveen</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div class="contact-detail">
+              <span>Phone / WhatsApp</span>
+              <a href="tel:+917732089968">+91 77320 89968</a>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="contact-detail">
+              <span>Location</span>
+              <strong>Hyderabad, Telangana, India</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal">
+          <div class="contact-form-card">
+            <form id="contactForm" novalidate>
+              <div class="form-grid">
+                <div class="field">
+                  <label for="cName">Full Name</label>
+                  <input type="text" id="cName" required autocomplete="name">
+                </div>
+                <div class="field">
+                  <label for="cEmail">Email Address</label>
+                  <input type="email" id="cEmail" required autocomplete="email">
+                </div>
+              </div>
+              <div class="field">
+                <label for="cSubject">Subject</label>
+                <input type="text" id="cSubject" required>
+              </div>
+              <div class="field">
+                <label for="cMessage">Message</label>
+                <textarea id="cMessage" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+              <p class="form-note" id="formStatus">I typically respond within 24 hours.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-row">
+    <p>&copy; 2026 Komari Naveen Kumar. All rights reserved.</p>
+    <a href="#hero">Back to top &uarr;</a>
+  </div>
+</footer>
+
+<script>
+// Scroll reveal
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{
+    if(e.isIntersecting){ e.target.classList.add('is-visible'); io.unobserve(e.target); }
+  });
+},{threshold:0.12});
+revealEls.forEach(el=>io.observe(el));
+
+// Active nav link on scroll
+const navLinks = document.querySelectorAll('.nav-link');
+const sections = document.querySelectorAll('main section[id]');
+const navObserver = new IntersectionObserver((entries)=>{
+  entries.forEach(entry=>{
+    if(entry.isIntersecting){
+      navLinks.forEach(l=>l.classList.remove('active'));
+      const active = document.querySelector('.nav-link[href="#'+entry.target.id+'"]');
+      if(active) active.classList.add('active');
+    }
+  });
+},{rootMargin:'-40% 0px -55% 0px'});
+sections.forEach(s=>navObserver.observe(s));
+
+// Mobile menu toggle (simple show/hide for nav list)
+const mobileToggle = document.getElementById('mobileToggle');
+const navListEl = document.querySelector('.nav-list');
+mobileToggle.addEventListener('click', ()=>{
+  const isOpen = navListEl.style.display === 'flex';
+  if(isOpen){
+    navListEl.style.display = '';
+    navListEl.style.position = '';
+  } else {
+    navListEl.style.display = 'flex';
+    navListEl.style.flexDirection = 'column';
+    navListEl.style.position = 'absolute';
+    navListEl.style.top = '64px';
+    navListEl.style.right = '24px';
+    navListEl.style.background = '#fff';
+    navListEl.style.border = '1px solid #DCE3EB';
+    navListEl.style.borderRadius = '8px';
+    navListEl.style.padding = '16px 24px';
+    navListEl.style.gap = '16px';
+    navListEl.style.boxShadow = '0 8px 24px rgba(10,31,56,0.12)';
+  }
+});
+navListEl.querySelectorAll('a').forEach(a=>{
+  a.addEventListener('click', ()=>{
+    if(window.innerWidth <= 980){ navListEl.style.display = ''; }
+  });
+});
+
+// Project filter
+const filterBtns = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+filterBtns.forEach(btn=>{
+  btn.addEventListener('click', ()=>{
+    filterBtns.forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    projectCards.forEach(card=>{
+      const show = filter === 'all' || card.dataset.category === filter;
+      card.style.display = show ? '' : 'none';
+    });
+  });
+});
+
+// Contact form (front-end only — wire to a backend/Formspree later)
+const form = document.getElementById('contactForm');
+const status = document.getElementById('formStatus');
+form.addEventListener('submit', (e)=>{
+  e.preventDefault();
+  status.textContent = "Thanks — your message has been noted. (Connect a backend or Formspree endpoint to actually send this.)";
+  status.style.color = 'var(--steel-500)';
+  form.reset();
+});
+</script>
+
+</body>
+</html>
